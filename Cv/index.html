@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount:wght@100..900&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Cv Jose Kevin Varon</title>
+
+     <style>
+      .name{
+        /*ancho*/
+         width: 100%;
+         /*largo*/
+         height: 300px;
+         /*Color de fondo div*/
+         background: #d1daf7;
+         /*Colocar el color de la clase estilo diagonal*/
+         transform: skewY(-5deg);
+
+      }
+      body{
+        /* Insersion de las margenes */
+        margin: 0;
+        /*Espaciado interno*/
+        padding: 0;
+        /*}color pantalla cuerpo */
+        background: #fff;
+      }
+
+      .name .content{
+        width: 50%;
+        height: 50%;
+        /*Marcador de pocicion */
+        position: absolute;
+        margin-top: 5%;
+        /*Direccion heaca donde mover el estilo seleccionado*/
+        left: 20%;
+      }
+
+      .name.content.p-1{
+        color: black;
+        font-family:"open sans", serif;
+        font-weight: bold;
+        /*Tamño de la letra*/
+        font-size: 100px;
+        transform: skewY(5deg);
+      }
+      .name.content.p-2{
+        color: black;
+        font-family:"open sans", serif;
+        /*Tamño de la letra*/
+        font-size: 250px;
+        transform: skewY(5deg);
+      }
+
+      .info{
+        width: 90%;
+        height: auto;
+        background: #DEE7E7;
+         /*Colocacion de espacio para evitar el cruce con el div anterior*/
+        margin: 5% auto; 
+        /*Asignacion margenes div clase info*/
+        padding: 0 px;
+      }
+      .info .tituloseccion{
+        color: black;
+         /*Asignacion de fondo de texto*/
+         font-family: 'Gill Sans',   sans-serif;
+          /*Asignacion de tamaño de la letra */
+         font-size: xx-large;
+         /*Alineacion del texto en la mitad de la pagina*/
+         text-align: center;
+         /*Asignacion de la negrilla en el texto*/
+         font-weight: bolder;
+         /*Asignacion de fondo de texto*/
+         border-bottom: 2px grey dashed;
+
+      }
+      
+    .info .titulonombre {
+    color: black;
+    font-family: 'Gill Sans', sans-serif;
+    font-weight: bolder;
+    font-size: large;
+    /* codigo para que quede un elemento seguido de otro*/
+    display: inline;
+    }
+
+    .info .infonombre {
+    color: black;
+    font-family: 'Gill Sans', sans-serif;
+    font-weight: normal;
+    font-size: large;
+    display: inline;
+    }
+    .name .img {
+    position: absolute;
+    top: 18%;
+    right: 10%;
+    width: -180px;
+    height: 180px;
+    border-radius: 100%;
+    transform: skewY(5deg); /* Redireccionar la imagen */
+    overflow: hidden;
+    }
+
+    .name .img img {
+    width: 180px;
+    height: 220px;
+    }
+
+     </style>
+</head>
+<body>
+    <!--Creacion de la division -->
+    <!--Creacion de la clase acerca de perfil laboral en la division-->
+    <div class="name">
+    <div class="content">
+        <p class="p-1"><h1>Jose Kevin Varon</h1></p>
+        <p class="p-2"><h4>22 años, Estudiante</h4></p>
+    </div>
+    <div class="img">
+        <img src="../Cv/fotohdv.jpeg"  alt="">
+    </div>
+    </div>
+    <div>
+      <div class="info">
+    <p class="tituloseccion">Información Personal</p>
+    <p class="titulonombre">Nombres y apellidos:</p>
+    <p class="infonombre">Jose Kevin Varon</p><br>
+    <p class="titulonombre">Teléfono:</p>
+    <p class="infonombre">(+57)3112642912</p><br>
+    <p class="titulonombre">Email:</p>
+    <p class="infonombre">jose.varon@pi.edu.co</p><br>
+    </div>
+
+    <div class="info">
+    <p class="tituloseccion">Perfil profesional</p>
+    <p class="infonombre">Técnico en sistemas y estudiante universitario con interés ocupacional en 
+    programación orientada a objetos, diseño web y mantenimiento preventivo de equipos de cómputo. 
+    Persona respetuosa, paciente, solidaria, creativa, puntual y responsable. Comprometido con las actividades
+    que se asignen. Con alto grado de honestidad y compromiso social. Adaptación de equipo fácilmente para realizar las labores y compromisos propuestos.</p>
+    </div>
+
+
+</body>
+</html>
